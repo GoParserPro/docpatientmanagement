@@ -1,0 +1,6 @@
+{
+  "name": "Medical Management",
+  "description": "A fully functional Medical Management System app enabling patient registration, appointment booking, doctor consultations, treatments, progress updates, and billing history tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
